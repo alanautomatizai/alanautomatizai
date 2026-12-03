@@ -3,7 +3,7 @@
 **Systems & applied AI.** I design and run AI-powered systems that real businesses use every day: WhatsApp agents that answer customers 24/7, automation pipelines, internal dashboards and integrations between the tools a company already has.
 
 - 🚀 **Founder of [aiflows](https://main.aiflows.us)**: AI agents for customer service on WhatsApp, n8n automations and custom integrations for clinics, gyms, retail, real estate and hospitality.
-- ⚙️ **Automation Lead at AIA – Agência de Performance**: AI agents, data pipelines and internal platforms for a nationwide fitness studio network.
+- ⚙️ **Automation Developer at AIA – Agência de Performance**: I build AI agents, automations and internal tools for a nationwide fitness studio network, and support the client teams who use them day to day.
 - 🌎 Based in **Praia do Rosa, SC, Brazil**, working **remotely with teams anywhere in the world**.
 
 ### What I build
